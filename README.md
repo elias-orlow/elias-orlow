@@ -1,18 +1,20 @@
-<h1 align="center">Hello World 👋 I'm Elias!</h1>
-<h3 align="center">A self-taught Beginner in Programming from Germany</h3>
+<h1 align="center">Hello World 👋 I'm Elias!</h1> 
+<h3 align="center">Computer Science Student at the University of Applied Sciences Bremen</h3>
 
 **About me**
 
+- 🎓 Currently pursuing a B.Sc. in Computer Science with a focus on software development and data science
 
-- 💼 I'm aiming to build my career in IT.
+- 💼 Passionate about building a future career in IT and technology innovation
 
-- 📈 I am interested in data and computer science.
+- 🤝 I love learning from others and contributing to a collaborative developer community
 
-- ❤️ Let's create a community and learn from each other.
+- 💬 Feel free to reach out in German, English, Russian, Ukrainian, or Spanish
 
-- 💬 Write to me in Russian, English, German, or Spanish!
-  
-- 📫 How to reach me **orlow.elias03@gmail.com**
+- 📫 Contact me: orlow.elias03@gmail.com
+
+<h3 align="center">“Code. Learn. Improve. Repeat.” 🚀</h3>
+
 ---
 
 <h3>Things that I study</h3>
@@ -23,9 +25,6 @@
   <a href="https://en.wikipedia.org/wiki/Python_(programming_language)">
     <img alt="Python" src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" />
   </a>
-  <a href="https://en.wikipedia.org/wiki/C%2B%2B">
-    <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  </a>
   <a href="https://en.wikipedia.org/wiki/SQLite">
     <img alt="SQLite" src="https://img.shields.io/badge/Sqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
   </a>
@@ -34,9 +33,6 @@
   </a>
   <a href="https://en.wikipedia.org/wiki/PyCharm">
     <img alt="PyCharm" src="https://img.shields.io/badge/PyCharm-000000.svg?&style=for-the-badge&logo=PyCharm&logoColor=white" /> 
-  </a>
-  <a href="https://en.wikipedia.org/wiki/Visual_Studio">
-    <img alt="Visual Studio" src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white" />
   </a>
   <a href="https://en.wikipedia.org/wiki/Android_Studio">
     <img alt="Android Studio" src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
@@ -61,7 +57,7 @@
 <table align="center">
   <tr border: none;>
     <td><p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=elias-orlow&show_icons=true&locale=en" alt="elias-orlow" /></p></td>
-    <td><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elias-orlow&theme=white&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/></td>
+    <td><img align="center" src="https://github-readme-stats-api-holic-x.vercel.app/api/top-langs/?username=elias-orlow&theme=white&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
   </tr>
 </table>
 
