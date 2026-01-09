@@ -53,7 +53,7 @@
 </p>
 
 ---
-
+<!-- 
 <table align="center">
   <tr border: none;>
     <td><p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=elias-orlow&show_icons=true&locale=en" alt="elias-orlow" /></p></td>
@@ -61,5 +61,7 @@
   </tr>
 </table>
 
+-->
+<p align="center"> <img align="center" src="https://github-readme-stats-api-holic-x.vercel.app/api/top-langs/?username=elias-orlow&theme=white&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/> </p>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=elias-orlow&label=Profile%20views&color=0e75b6&style=flat" alt="elias-orlow" /> </p>
