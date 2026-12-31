@@ -34,11 +34,14 @@
   <a href="https://en.wikipedia.org/wiki/PyCharm">
     <img alt="PyCharm" src="https://img.shields.io/badge/PyCharm-000000.svg?&style=for-the-badge&logo=PyCharm&logoColor=white" /> 
   </a>
-  <a href="https://en.wikipedia.org/wiki/Android_Studio">
-    <img alt="Android Studio" src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
-  </a>
   <a href="https://en.wikipedia.org/wiki/IntelliJ_IDEA">
     <img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white" />
+  </a>
+  <a href="https://de.wikipedia.org/wiki/LaTeX">
+    <img alt="LaTeX" src="https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white" />
+  </a>
+  <a href="https://de.wikipedia.org/wiki/Cisco_Systems">
+    <img alt="Cisco" src="https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=white" />
   </a>
 </p>
 
